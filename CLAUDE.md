@@ -1,6 +1,6 @@
 # CLAUDE.md: zz-fixture Technical Directive & Fixture Profiling Guide
 
-Dokumen ini menjadi sumber kebenaran operasional untuk Claude Code, agen AI, dan pengembang dalam memetakan, memvalidasi, dan mengintegrasikan profil lampu panggung `zz-fixture` ke dalam ekosistem riset skripsi dan konsol ZZLUXORA v10.
+Dokumen ini menjadi sumber kebenaran operasional untuk Claude Code, agen AI, dan pengembang dalam memetakan, memvalidasi, dan mengintegrasikan profil lampu panggung `zz-fixture` ke dalam ekosistem riset skripsi dan konsol ZZLUXORA v10.1.
 
 ---
 
@@ -95,7 +95,7 @@ Seluruh spesifikasi di bawah ini diambil langsung dari tag XML `<Manufacturer>`,
 - **Tipe & Mode:** `Color Changer` / `Modes` (8 Channels)
 - **Fisik:** Bulb `LED`, Dimensions `750 x 750 x 100 mm`, Power `12 W`, DMX `3-pin`
 - **Emisi Warna:** Physical 4-Kanal RGBW (Red, Green, Blue, dan Dedicated Pure White)
-- **Status:** Katalog fixture dan unit uji laboratorium (*bench testing*) untuk validasi dekomposisi RGBW pada `core/color_engine.py` ZZLUXORA v10:
+- **Status:** Katalog fixture dan unit uji laboratorium (*bench testing*) untuk validasi dekomposisi RGBW pada `core/color_engine.py` ZZLUXORA v10.1:
   $$W = \min(R, G, B)$$
   $$R' = R - W, \quad G' = G - W, \quad B' = B - W$$
 - **Pemetaan Kanal DMX (8-Channel Mode):**
@@ -146,6 +146,9 @@ Seluruh spesifikasi di bawah ini diambil langsung dari tag XML `<Manufacturer>`,
    - `BLU` = Blue Intensity (Pure Blue)
    - `WHT` = White Intensity (Pure White; hanya aktif pada `Illumsolid-YSP01` dan `Kumastb-STL47`)
    - `STR` = Strobe / Shutter (Cyan/Purple; aktif pada `Kumastb-STL47` dan `Wisdom-54X3`)
+   - `PRG` = Program / Built-in Macro (Purple; aktif pada `Alien-AL36`, `Illumsolid-YSP01`, dan `Kumastb-STL47`)
+   - `SPD` = Speed (Slate Grey; aktif pada `Alien-AL36`, `Kumastb-STL47`, dan `Wisdom-54X3`)
+   - `FX` = Effect / Internal Macro (Hot Pink; aktif pada `Wisdom-54X3`)
 3. **Pengujian Loopback / SITL QLC+:**
    - Template workspace 8CH tersedia di `D:\ANDREAS\PERSONAL\zzluxora\showfiles\qlcplus_template.qxw` (QLC+ v5, 4x `ZZLUXORA / PAR RGBW 8CH` di Universe 0 alamat 0/8/16/24) dan template 4CH di `D:\ANDREAS\PERSONAL\zzluxora\showfiles\zzluxora_test.qxw` (QLC+ v4, 4x `Generic RGBW`), atau gunakan proyek `.qxw` uji lokal yang memuat profil `.qxf` dari repositori ini.
    - Arahkan output Art-Net ke `127.0.0.1:6454` (Universe 0/1) dengan mode Passthrough aktif di QLC+.

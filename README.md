@@ -1,12 +1,12 @@
 # zz-fixture: Stage Lighting Fixture Definitions
 
 Koleksi profil definisi fixture lampu panggung (`.qxf`) untuk QLC+ (Q Light Controller Plus v4.14.4+) dan konsol pencahayaan [ZZLUXORA](https://zzdree.my.id/zzluxora/).
-Dirancang, diuji, dan dipelihara oleh Andreas Restuawanta Christwara (`zzdevxx`) untuk riset pencahayaan panggung dan tata ibadah Gereja Isa Almasih (GIA) Deliksari Semarang.
+Dirancang, diuji, dan dipelihara oleh [Andreas Restuawanta Christwara](https://zzdree.my.id/home) (`zzdevxx`) untuk riset pencahayaan panggung dan tata ibadah Gereja Isa Almasih (GIA) Deliksari Semarang.
 
 [![Format](https://img.shields.io/badge/Format-QLC%2B%20.qxf-blue?style=flat-square)](https://www.qlcplus.org)
 [![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 [![Compatibility](https://img.shields.io/badge/Compatibility-QLC%2B%20v4.14.4%20%7C%20v5%20%7C%20ZZLUXORA-orange?style=flat-square)](https://github.com/zzdevxx/zzluxora)
-[![Research](https://img.shields.io/badge/Research-Skripsi%20FT%20UNNES-red?style=flat-square)](https://github.com/zzdevxx/zzluxora-thesis)
+[![Research](https://img.shields.io/badge/Research-Skripsi%20FT%20UNNES-red?style=flat-square)](https://zzdree.my.id/projects/zzluxora-thesis)
 
 ---
 
@@ -14,10 +14,11 @@ Dirancang, diuji, dan dipelihara oleh Andreas Restuawanta Christwara (`zzdevxx`)
 
 | Komponen | Repositori | Hubungan Teknis |
 |---|---|---|
-| **Profil Fixture** | [**`zzdevxx/zz-fixture`**](https://github.com/zzdevxx/zz-fixture) *(Repo Ini)* | Master `.qxf` untuk 5 lampu panggung (4 unit rig aktif `zzdree 36X` + 4 profil katalog). |
+| **Profil Fixture** | [**`zzdevxx/zz-fixture`**](https://github.com/zzdevxx/zz-fixture) *(Repo Ini)* | Master `.qxf` untuk 5 profil fixture: 4 profil katalog + `zzdree 36X` (4 unit aktif). |
 | **Software Konsol** | [**`zzdevxx/zzluxora`**](https://github.com/zzdevxx/zzluxora) | Mengonversi `.qxf` ke `.zfx` di `fixtures/` serta memverifikasi paritas kanal lewat unit test & `verify_ecosystem.py`. Portal unduhan: [zzdree.my.id/zzluxora](https://zzdree.my.id/zzluxora/). |
 | **Hardware Node** | [**`zzdevxx/esp32-artnet-dmx`**](https://github.com/zzdevxx/esp32-artnet-dmx) | Receiver WiFi Art-Net 4 ke RS-485 DMX512 (v5.2.0) yang menggerakkan lampu fisik. |
-| **Naskah & Riset** | [**`zzdevxx/zzluxora-thesis`**](https://github.com/zzdevxx/zzluxora-thesis) | Naskah skripsi FT UNNES, model V-A ke HSV-RGBW, dan uji panggung GIA Deliksari. |
+| **Naskah & Riset** | [**`zzluxora-thesis`**](https://zzdree.my.id/projects/zzluxora-thesis) | Naskah skripsi FT UNNES, model V-A ke HSV-RGBW, dan uji panggung GIA Deliksari. |
+| **Portal & Portofolio** | [**`zzdree.my.id/home`**](https://zzdree.my.id/home) | Indeks portofolio proyek `zzdevxx` serta halaman rilis ekosistem ZZLUXORA ([zzdree.my.id/zzluxora](https://zzdree.my.id/zzluxora/)). |
 
 ---
 
@@ -111,7 +112,7 @@ Seluruh berkas definisi menggunakan skema XML QLC+ `FixtureDefinition` (Creator:
 - **Pabrikan / Model:** `Kumastb` / `STL47`
 - **Tipe / Mode:** `Color Changer` / `Modes` (8 Channels)
 - **Konsumsi Daya:** 12 W, LED, konektor DMX 3-pin
-- **Karakteristik:** Mini PAR LED 12W RGBW yang digunakan sebagai unit uji laboratorium (*bench testing*) untuk memvalidasi algoritma dekomposisi 4-kanal RGBW pada ZZLUXORA v10:
+- **Karakteristik:** Mini PAR LED 12W RGBW yang digunakan sebagai unit uji laboratorium (*bench testing*) untuk memvalidasi algoritma dekomposisi 4-kanal RGBW pada ZZLUXORA v10.1:
 
 $$\begin{aligned}
 W &= \min(R, G, B) \\
