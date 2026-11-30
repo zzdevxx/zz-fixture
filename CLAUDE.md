@@ -147,7 +147,7 @@ Seluruh spesifikasi di bawah ini diambil langsung dari tag XML `<Manufacturer>`,
    - `WHT` = White Intensity (Pure White; hanya aktif pada `Illumsolid-YSP01` dan `Kumastb-STL47`)
    - `STR` = Strobe / Shutter (Cyan/Purple; aktif pada `Kumastb-STL47` dan `Wisdom-54X3`)
 3. **Pengujian Loopback / SITL QLC+:**
-   - Gunakan template workspace di `D:\ANDREAS\PERSONAL\zzluxora\showfiles\qlcplus_template.qxw` (atau proyek `.qxw` uji lokal).
+   - Template workspace 8CH tersedia di `D:\ANDREAS\PERSONAL\zzluxora\showfiles\qlcplus_template.qxw` (QLC+ v5, 4x `ZZLUXORA / PAR RGBW 8CH` di Universe 0 alamat 0/8/16/24) dan template 4CH di `D:\ANDREAS\PERSONAL\zzluxora\showfiles\zzluxora_test.qxw` (QLC+ v4, 4x `Generic RGBW`), atau gunakan proyek `.qxw` uji lokal yang memuat profil `.qxf` dari repositori ini.
    - Arahkan output Art-Net ke `127.0.0.1:6454` (Universe 0/1) dengan mode Passthrough aktif di QLC+.
 4. **Standar Ekstensi Berkas:**
    - Profil QLC+: `.qxf` (XML)

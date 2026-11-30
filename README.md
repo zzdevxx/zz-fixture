@@ -187,8 +187,8 @@ cp Alien-AL36.qxf Illumsolid-YSP01.qxf Kumastb-STL47.qxf Wisdom-54X3.qxf zzdree-
 
 ### 3. Integrasi ke ZZLUXORA
 
-- Profil `.qxf` kompatibel dengan parser `core/project_io.py` dan editor `ui/panels/fixture_editor.py` pada konsol [ZZLUXORA](https://zzdree.my.id/zzluxora/).
-- Berkas `.qxf` dikonversi ke format JSON `.zfx` di `zzluxora/fixtures/` untuk patching kanal DMX pada konsol.
+- Berkas `.qxf` pada repositori ini merupakan definisi XML standar QLC+ yang dicerminkan (*mirrored*) menjadi profil JSON `.zfx` di `zzluxora/fixtures/*.zfx` pada konsol [ZZLUXORA](https://zzdree.my.id/zzluxora/).
+- Konsol ZZLUXORA memuat dan menyunting profil fixture format `.zfx` secara langsung (`ui/panels/fixture_list.py` dan `ui/panels/fixture_editor.py`), bukan membaca `.qxf` secara langsung (`core/project_io.py` mengelola berkas showfile `.zlx`). Paritas kanal antara `.qxf` dan `.zfx` diverifikasi melalui `tools/verify_ecosystem.py` dan unit test.
 
 ---
 
